@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search</title>
+</head>
+<body>
+    <h1>Search by Category</h1>
+    <form method="post">
+        <input type="text" name="category" placeholder="Category" required>
+        <button type="submit">Search</button>
+    </form>
+
+    <ul>
+        {% for p in products %}
+        <li>{{ p.name }} - {{ p.category }} - {{ p.price }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">Back</a>
+</body>
+</html>
